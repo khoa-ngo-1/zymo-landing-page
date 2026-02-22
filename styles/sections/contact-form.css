@@ -1,0 +1,47 @@
+.zymo-contact-form {
+  padding: 8rem 0;
+}
+
+.zymo-contact-form__heading {
+  margin-bottom: 3.2rem;
+  text-align: center;
+  font-weight: var(--font-semibold);
+}
+
+@media screen and (min-width: 750px) {
+  .zymo-contact-form__inner {
+    width: 50%;
+  }
+}
+
+.zymo-contact-form__submit-btn-wrapper {
+  margin-top: 2.4rem;
+  display: flex;
+  justify-content: center;
+}
+
+.zymo-contact-form__message {
+  margin-bottom: 1.6rem;
+  font-size: 2rem;
+  line-height: normal;
+}
+
+@media screen and (min-width: 750px) {
+  .zymo-contact-form__message {
+    font-size: 2.4rem;
+  }
+}
+
+.zymo-contact-form__message svg {
+  width: 2rem;
+  height: 2rem;
+  display: inline;
+}
+
+@media screen and (min-width: 750px) {
+  .zymo-contact-form__message svg {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+  
+}

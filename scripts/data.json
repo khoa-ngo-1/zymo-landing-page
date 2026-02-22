@@ -1,0 +1,26 @@
+{            
+  "card_1": {
+    "title": "Microbiomics",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec suscipit auctor dui, sed efficitur ligula.",
+    "image_url": "/microbiomics.webp",
+    "url": "https://google.com"
+  },
+  "card_2": {
+    "title": "Sample Collection",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec suscipit auctor dui, sed efficitur ligula. Lorem ipsum dolor sit amet.",
+    "image_url": "/banner_card_grande.webp",
+    "url": "https://google.com"
+  },
+  "card_3": {
+    "title": "DNA Purification",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec suscipit auctor dui, sed efficitur ligula. onec suscipit auctor dui, sed efficitur ligula.",
+    "image_url": "/isolating_dna.webp",
+    "url": "https://google.com"
+  },
+  "card_4": {
+    "title": "RNA Purification",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec suscipit auctor dui, sed efficitur ligula. Sed efficitur ligula.",
+    "image_url": "/mrna.webp",
+    "url": "https://google.com"
+  }
+}
